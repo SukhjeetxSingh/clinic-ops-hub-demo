@@ -1,0 +1,45 @@
+admit_date,discharge_date,ipd_no,patient,doctor,department,ward,stay_days,referral_source,gross,discount,net,professional_fee
+2026-11-10,2026-11-12,IPD-501,Neel Sethi,Dr. B. Consultant,Orthopaedics,Semi-private,2,SELF,41000,0,41000,10250
+2026-11-11,2026-11-16,IPD-502,Diya Mehta,Dr. A. Consultant,General Medicine,ICU,5,SELF,98000,0,98000,14700
+2026-11-12,2026-11-16,IPD-503,Anaya Kapoor,Dr. C. Consultant,Paediatrics,General,4,COMPANY,17000,1700,15300,3060
+2026-11-12,2026-11-14,IPD-504,Vihaan Sethi,Dr. F. Visiting,Gynaecology,Private,2,COMPANY,33000,0,33000,6600
+2026-11-13,2026-11-15,IPD-505,Neel Joshi,Dr. F. Visiting,Gynaecology,General,2,SELF,19000,0,19000,4750
+2026-11-13,2026-11-17,IPD-506,Mira Pillai,Dr. D. Visiting,Cardiology,General,4,SELF,41000,2050,38950,7790
+2026-11-14,2026-11-19,IPD-507,Riya Verma,Dr. F. Visiting,Gynaecology,General,5,SELF,38500,0,38500,5775
+2026-11-14,2026-11-18,IPD-508,Isha Iyer,Dr. G. Visiting,Dermatology,Private,4,SELF,42000,4200,37800,9450
+2026-11-14,2026-11-18,IPD-509,Anaya Mehta,Dr. H. Visiting,Surgery,ICU,4,COMPANY,70000,3500,66500,13300
+2026-11-15,2026-11-17,IPD-510,Arjun Bose,Dr. B. Consultant,Orthopaedics,Semi-private,2,INTERNAL DOCTOR,27000,2700,24300,3645
+2026-11-15,2026-11-17,IPD-511,Sara Patel,Dr. D. Visiting,Cardiology,Private,2,COMPANY,42000,0,42000,10500
+2026-11-16,2026-11-17,IPD-512,Sara Patel,Dr. H. Visiting,Surgery,General,1,SELF,22500,0,22500,5625
+2026-11-16,2026-11-18,IPD-513,Meera Joshi,Dr. G. Visiting,Dermatology,General,2,SELF,17000,1700,15300,3060
+2026-11-17,2026-11-20,IPD-514,Vihaan Sethi,Dr. E. Visiting,ENT,ICU,3,SELF,70000,3500,66500,13300
+2026-11-17,2026-11-21,IPD-515,Sara Patel,Dr. B. Consultant,Orthopaedics,Semi-private,4,SELF,45000,2250,42750,10687
+2026-11-18,2026-11-19,IPD-516,Diya Joshi,Dr. D. Visiting,Cardiology,Private,1,EXTERNAL DOCTOR,23000,1150,21850,5462
+2026-11-18,2026-11-19,IPD-517,Tara Desai,Dr. G. Visiting,Dermatology,General,1,EXTERNAL DOCTOR,37500,3750,33750,6750
+2026-11-19,2026-11-24,IPD-518,Vihaan Bose,Dr. D. Visiting,Cardiology,ICU,5,INTERNAL DOCTOR,68000,0,68000,10200
+2026-11-20,2026-11-24,IPD-519,Kabir Nair,Dr. C. Consultant,Paediatrics,General,4,COMPANY,21000,1050,19950,2992
+2026-11-20,2026-11-24,IPD-520,Tara Gill,Dr. D. Visiting,Cardiology,ICU,4,SELF,86000,0,86000,17200
+2026-11-20,2026-11-23,IPD-521,Kabir Khan,Dr. G. Visiting,Dermatology,ICU,3,SELF,44000,2200,41800,6270
+2026-11-21,2026-11-25,IPD-522,Tara Iyer,Dr. A. Consultant,General Medicine,ICU,4,INTERNAL DOCTOR,55000,5500,49500,12375
+2026-11-21,2026-11-22,IPD-523,Meera Khan,Dr. A. Consultant,General Medicine,Private,1,COMPANY,34000,0,34000,5100
+2026-11-21,2026-11-26,IPD-524,Kian Verma,Dr. A. Consultant,General Medicine,Private,5,INTERNAL DOCTOR,61000,0,61000,15250
+2026-11-22,2026-11-23,IPD-525,Sara Bose,Dr. E. Visiting,ENT,Private,1,EXTERNAL DOCTOR,17000,850,16150,3230
+2026-11-22,2026-11-26,IPD-526,Diya Gill,Dr. G. Visiting,Dermatology,Semi-private,4,SELF,45000,4500,40500,10125
+2026-11-22,2026-11-23,IPD-527,Tara Nair,Dr. G. Visiting,Dermatology,Private,1,SELF,16000,1600,14400,2160
+2026-11-23,2026-11-28,IPD-528,Nia Khan,Dr. B. Consultant,Orthopaedics,Semi-private,5,SELF,36500,0,36500,9125
+2026-11-23,2026-11-24,IPD-529,Vihaan Menon,Dr. A. Consultant,General Medicine,General,1,EXTERNAL DOCTOR,9500,475,9025,2256
+2026-11-23,2026-11-28,IPD-530,Zoya Rao,Dr. A. Consultant,General Medicine,ICU,5,SELF,83000,4150,78850,19712
+2026-11-24,2026-11-26,IPD-531,Rohan Rao,Dr. A. Consultant,General Medicine,ICU,2,SELF,62000,6200,55800,8370
+2026-11-24,2026-11-25,IPD-532,Riya Joshi,Dr. B. Consultant,Orthopaedics,Semi-private,1,COMPANY,37500,1875,35625,7125
+2026-11-24,2026-11-29,IPD-533,Rohan Kapoor,Dr. D. Visiting,Cardiology,ICU,5,SELF,95000,0,95000,23750
+2026-11-25,2026-11-28,IPD-534,Om Patel,Dr. D. Visiting,Cardiology,ICU,3,SELF,62000,3100,58900,11780
+2026-11-25,2026-11-26,IPD-535,Sara Nair,Dr. F. Visiting,Gynaecology,Semi-private,1,SELF,16500,1650,14850,2970
+2026-11-26,2026-11-28,IPD-536,Anaya Rao,Dr. E. Visiting,ENT,ICU,2,SELF,63000,6300,56700,11340
+2026-11-27,2026-11-28,IPD-537,Aarav Patel,Dr. H. Visiting,Surgery,General,1,INTERNAL DOCTOR,41500,4150,37350,9337
+2026-11-27,2026-11-28,IPD-538,Isha Desai,Dr. E. Visiting,ENT,Private,1,SELF,44000,4400,39600,5940
+2026-11-27,2026-11-29,IPD-539,Tara Iyer,Dr. C. Consultant,Paediatrics,Semi-private,2,COMPANY,47000,2350,44650,8930
+2026-11-28,2026-12-03,IPD-540,Neel Patel,Dr. B. Consultant,Orthopaedics,Private,5,COMPANY,45000,2250,42750,8550
+2026-11-29,2026-11-30,IPD-541,Mira Patel,Dr. G. Visiting,Dermatology,Private,1,SELF,24000,0,24000,6000
+2026-11-29,2026-12-03,IPD-542,Riya Verma,Dr. H. Visiting,Surgery,Semi-private,4,SELF,41000,0,41000,6150
+2026-11-30,2026-12-04,IPD-543,Riya Nair,Dr. C. Consultant,Paediatrics,ICU,4,COMPANY,61000,6100,54900,10980
+2026-11-30,2026-12-04,IPD-544,Isha Khan,Dr. C. Consultant,Paediatrics,Semi-private,4,SELF,41000,0,41000,8200

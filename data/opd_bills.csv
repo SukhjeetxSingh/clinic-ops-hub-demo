@@ -1,0 +1,352 @@
+date,bill_no,patient_id,patient,doctor,department,referral_source,referral_name,gross,discount,net,payment_mode
+2026-11-10,OPD-1001,P-1114,Rohan Desai,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Z,550,0,550,Cash
+2026-11-10,OPD-1002,P-1015,Kabir Kapoor,Dr. G. Visiting,Dermatology,SELF,,600,0,600,UPI
+2026-11-10,OPD-1003,P-1366,Mira Menon,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. X,900,0,900,Credit
+2026-11-10,OPD-1004,P-1357,Riya Khan,Dr. E. Visiting,ENT,COMPANY,Company C,600,0,600,UPI
+2026-11-10,OPD-1005,P-1052,Kabir Sethi,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Cash
+2026-11-10,OPD-1006,P-1135,Diya Pillai,Dr. F. Visiting,Gynaecology,INTERNAL DOCTOR,,850,85,765,Cash
+2026-11-10,OPD-1007,P-1150,Nia Gill,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Z,600,60,540,UPI
+2026-11-10,OPD-1008,P-1116,Sara Mehta,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. X,600,60,540,Cash
+2026-11-10,OPD-1009,P-1232,Tara Nair,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Card
+2026-11-10,OPD-1010,P-1343,Arjun Mehta,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,UPI
+2026-11-10,OPD-1011,P-1236,Neel Iyer,Dr. D. Visiting,Cardiology,SELF,,900,0,900,UPI
+2026-11-10,OPD-1012,P-1016,Dev Sethi,Dr. F. Visiting,Gynaecology,INTERNAL DOCTOR,,700,0,700,Card
+2026-11-10,OPD-1013,P-1367,Dev Kapoor,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,600,60,540,Credit
+2026-11-10,OPD-1014,P-1071,Anaya Iyer,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. Z,800,40,760,Credit
+2026-11-10,OPD-1015,P-1112,Rohan Verma,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Cash
+2026-11-11,OPD-1016,P-1348,Meera Iyer,Dr. E. Visiting,ENT,COMPANY,Company C,1100,0,1100,Cash
+2026-11-11,OPD-1017,P-1080,Kian Patel,Dr. E. Visiting,ENT,SELF,,900,0,900,Card
+2026-11-11,OPD-1018,P-1320,Sara Kapoor,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. X,900,0,900,Card
+2026-11-11,OPD-1019,P-1000,Nia Khan,Dr. C. Consultant,Paediatrics,COMPANY,Company D,900,90,810,Cash
+2026-11-11,OPD-1020,P-1122,Diya Rao,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,750,37,713,Cash
+2026-11-11,OPD-1021,P-1035,Mira Joshi,Dr. B. Consultant,Orthopaedics,SELF,,900,0,900,UPI
+2026-11-11,OPD-1022,P-1135,Yash Menon,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,1300,0,1300,UPI
+2026-11-11,OPD-1023,P-1343,Tara Pillai,Dr. D. Visiting,Cardiology,EXTERNAL DOCTOR,Ext. Dr. Z,1050,52,998,Credit
+2026-11-11,OPD-1024,P-1032,Dev Patel,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,600,0,600,UPI
+2026-11-11,OPD-1025,P-1036,Diya Rao,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Cash
+2026-11-11,OPD-1026,P-1036,Yash Rao,Dr. A. Consultant,General Medicine,SELF,,550,0,550,Card
+2026-11-11,OPD-1027,P-1276,Rohan Verma,Dr. H. Visiting,Surgery,SELF,,800,0,800,UPI
+2026-11-11,OPD-1028,P-1097,Meera Desai,Dr. H. Visiting,Surgery,SELF,,1100,0,1100,Credit
+2026-11-11,OPD-1029,P-1239,Diya Desai,Dr. F. Visiting,Gynaecology,COMPANY,Company A,1000,50,950,Credit
+2026-11-11,OPD-1030,P-1098,Vihaan Pillai,Dr. F. Visiting,Gynaecology,COMPANY,Company B,700,0,700,Credit
+2026-11-11,OPD-1031,P-1127,Kabir Pillai,Dr. C. Consultant,Paediatrics,INTERNAL DOCTOR,,550,27,523,Cash
+2026-11-11,OPD-1032,P-1007,Kabir Rao,Dr. A. Consultant,General Medicine,SELF,,900,0,900,UPI
+2026-11-11,OPD-1033,P-1246,Vihaan Sethi,Dr. G. Visiting,Dermatology,SELF,,900,0,900,Cash
+2026-11-11,OPD-1034,P-1001,Neel Iyer,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,Credit
+2026-11-11,OPD-1035,P-1356,Mira Verma,Dr. E. Visiting,ENT,SELF,,900,0,900,UPI
+2026-11-11,OPD-1036,P-1111,Diya Shah,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Card
+2026-11-12,OPD-1037,P-1206,Meera Rao,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Cash
+2026-11-12,OPD-1038,P-1298,Om Khan,Dr. B. Consultant,Orthopaedics,COMPANY,Company C,900,90,810,UPI
+2026-11-12,OPD-1039,P-1135,Neel Joshi,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,Card
+2026-11-12,OPD-1040,P-1004,Kian Desai,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. X,950,0,950,UPI
+2026-11-12,OPD-1041,P-1035,Anaya Gill,Dr. E. Visiting,ENT,COMPANY,Company C,600,30,570,UPI
+2026-11-12,OPD-1042,P-1360,Sara Patel,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Card
+2026-11-12,OPD-1043,P-1059,Meera Joshi,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Y,600,30,570,Card
+2026-11-12,OPD-1044,P-1351,Arjun Verma,Dr. D. Visiting,Cardiology,EXTERNAL DOCTOR,Ext. Dr. Y,1050,0,1050,Cash
+2026-11-12,OPD-1045,P-1141,Diya Patel,Dr. B. Consultant,Orthopaedics,SELF,,900,0,900,Card
+2026-11-12,OPD-1046,P-1082,Kian Menon,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,Cash
+2026-11-12,OPD-1047,P-1076,Mira Shah,Dr. B. Consultant,Orthopaedics,COMPANY,Company C,600,60,540,UPI
+2026-11-12,OPD-1048,P-1021,Sara Gill,Dr. G. Visiting,Dermatology,SELF,,600,0,600,Cash
+2026-11-12,OPD-1049,P-1349,Anaya Desai,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,Card
+2026-11-12,OPD-1050,P-1383,Rohan Rao,Dr. G. Visiting,Dermatology,SELF,,1100,0,1100,UPI
+2026-11-12,OPD-1051,P-1091,Dev Menon,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. Z,700,0,700,UPI
+2026-11-13,OPD-1052,P-1328,Yash Sethi,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,750,37,713,Card
+2026-11-13,OPD-1053,P-1133,Isha Iyer,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Cash
+2026-11-13,OPD-1054,P-1176,Dev Menon,Dr. B. Consultant,Orthopaedics,COMPANY,Company A,1100,55,1045,Credit
+2026-11-13,OPD-1055,P-1022,Riya Patel,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,UPI
+2026-11-13,OPD-1056,P-1035,Dev Khan,Dr. F. Visiting,Gynaecology,SELF,,1000,0,1000,Cash
+2026-11-13,OPD-1057,P-1341,Riya Khan,Dr. E. Visiting,ENT,COMPANY,Company D,1100,55,1045,Card
+2026-11-13,OPD-1058,P-1215,Neel Nair,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Card
+2026-11-13,OPD-1059,P-1155,Sara Kapoor,Dr. G. Visiting,Dermatology,COMPANY,Company D,1100,0,1100,Card
+2026-11-13,OPD-1060,P-1345,Vihaan Verma,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. Z,1100,55,1045,UPI
+2026-11-13,OPD-1061,P-1339,Nia Khan,Dr. B. Consultant,Orthopaedics,COMPANY,Company A,750,75,675,UPI
+2026-11-13,OPD-1062,P-1075,Aarav Shah,Dr. E. Visiting,ENT,COMPANY,Company B,600,0,600,Credit
+2026-11-13,OPD-1063,P-1322,Om Kapoor,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,900,45,855,Credit
+2026-11-13,OPD-1064,P-1075,Aarav Desai,Dr. G. Visiting,Dermatology,SELF,,600,0,600,Credit
+2026-11-13,OPD-1065,P-1356,Yash Pillai,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Cash
+2026-11-13,OPD-1066,P-1233,Rohan Pillai,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Card
+2026-11-13,OPD-1067,P-1368,Yash Menon,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Credit
+2026-11-13,OPD-1068,P-1230,Arjun Rao,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,Card
+2026-11-13,OPD-1069,P-1225,Kabir Bose,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. X,800,40,760,Card
+2026-11-14,OPD-1070,P-1199,Om Patel,Dr. D. Visiting,Cardiology,SELF,,1200,0,1200,Credit
+2026-11-14,OPD-1071,P-1180,Sara Sethi,Dr. H. Visiting,Surgery,SELF,,800,0,800,Credit
+2026-11-14,OPD-1072,P-1139,Riya Verma,Dr. D. Visiting,Cardiology,COMPANY,Company A,1200,0,1200,Credit
+2026-11-14,OPD-1073,P-1084,Kian Joshi,Dr. F. Visiting,Gynaecology,COMPANY,Company A,1000,100,900,Credit
+2026-11-14,OPD-1074,P-1219,Rohan Pillai,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. X,400,40,360,Cash
+2026-11-14,OPD-1075,P-1108,Kian Khan,Dr. E. Visiting,ENT,COMPANY,Company C,900,45,855,Credit
+2026-11-14,OPD-1076,P-1129,Kabir Verma,Dr. E. Visiting,ENT,SELF,,900,0,900,Cash
+2026-11-14,OPD-1077,P-1332,Kabir Shah,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. X,550,0,550,UPI
+2026-11-14,OPD-1078,P-1318,Rohan Rao,Dr. D. Visiting,Cardiology,SELF,,900,0,900,UPI
+2026-11-14,OPD-1079,P-1288,Vihaan Pillai,Dr. H. Visiting,Surgery,SELF,,800,0,800,Card
+2026-11-14,OPD-1080,P-1310,Nia Desai,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,UPI
+2026-11-14,OPD-1081,P-1013,Sara Sethi,Dr. E. Visiting,ENT,COMPANY,Company D,600,60,540,UPI
+2026-11-14,OPD-1082,P-1353,Anaya Desai,Dr. B. Consultant,Orthopaedics,SELF,,1100,0,1100,Card
+2026-11-14,OPD-1083,P-1400,Diya Gill,Dr. B. Consultant,Orthopaedics,SELF,,1100,0,1100,Credit
+2026-11-15,OPD-1084,P-1291,Nia Sethi,Dr. D. Visiting,Cardiology,SELF,,1200,0,1200,Card
+2026-11-15,OPD-1085,P-1166,Isha Verma,Dr. A. Consultant,General Medicine,SELF,,700,0,700,UPI
+2026-11-15,OPD-1086,P-1174,Arjun Iyer,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Cash
+2026-11-15,OPD-1087,P-1368,Riya Verma,Dr. D. Visiting,Cardiology,COMPANY,Company B,900,0,900,Credit
+2026-11-15,OPD-1088,P-1008,Kabir Bose,Dr. H. Visiting,Surgery,SELF,,1100,0,1100,UPI
+2026-11-15,OPD-1089,P-1156,Om Gill,Dr. G. Visiting,Dermatology,SELF,,600,0,600,Credit
+2026-11-15,OPD-1090,P-1381,Mira Khan,Dr. F. Visiting,Gynaecology,SELF,,1000,0,1000,Card
+2026-11-15,OPD-1091,P-1128,Anaya Desai,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,950,47,903,UPI
+2026-11-16,OPD-1092,P-1023,Diya Bose,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,UPI
+2026-11-16,OPD-1093,P-1293,Sara Verma,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,800,0,800,Credit
+2026-11-16,OPD-1094,P-1026,Arjun Verma,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. X,950,0,950,Cash
+2026-11-16,OPD-1095,P-1295,Diya Joshi,Dr. G. Visiting,Dermatology,COMPANY,Company B,900,0,900,Card
+2026-11-16,OPD-1096,P-1060,Mira Menon,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,UPI
+2026-11-16,OPD-1097,P-1226,Sara Menon,Dr. G. Visiting,Dermatology,SELF,,900,0,900,Card
+2026-11-16,OPD-1098,P-1378,Meera Kapoor,Dr. A. Consultant,General Medicine,SELF,,900,0,900,UPI
+2026-11-16,OPD-1099,P-1122,Isha Mehta,Dr. E. Visiting,ENT,INTERNAL DOCTOR,,600,0,600,UPI
+2026-11-16,OPD-1100,P-1230,Nia Verma,Dr. A. Consultant,General Medicine,SELF,,700,0,700,Card
+2026-11-16,OPD-1101,P-1147,Sara Pillai,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Cash
+2026-11-16,OPD-1102,P-1320,Om Kapoor,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Credit
+2026-11-16,OPD-1103,P-1331,Rohan Iyer,Dr. B. Consultant,Orthopaedics,COMPANY,Company B,1100,0,1100,Cash
+2026-11-16,OPD-1104,P-1157,Nia Bose,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Credit
+2026-11-16,OPD-1105,P-1155,Neel Iyer,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,900,90,810,Credit
+2026-11-16,OPD-1106,P-1020,Riya Khan,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. Z,800,80,720,Card
+2026-11-16,OPD-1107,P-1345,Om Patel,Dr. A. Consultant,General Medicine,COMPANY,Company C,400,0,400,Cash
+2026-11-16,OPD-1108,P-1265,Kian Iyer,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,UPI
+2026-11-16,OPD-1109,P-1240,Tara Menon,Dr. G. Visiting,Dermatology,COMPANY,Company C,900,0,900,Card
+2026-11-16,OPD-1110,P-1210,Zoya Bose,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,600,30,570,Cash
+2026-11-16,OPD-1111,P-1129,Dev Desai,Dr. H. Visiting,Surgery,COMPANY,Company D,800,40,760,Cash
+2026-11-16,OPD-1112,P-1027,Vihaan Gill,Dr. H. Visiting,Surgery,SELF,,1100,0,1100,Credit
+2026-11-16,OPD-1113,P-1104,Arjun Joshi,Dr. H. Visiting,Surgery,SELF,,800,0,800,Card
+2026-11-17,OPD-1114,P-1247,Zoya Rao,Dr. E. Visiting,ENT,SELF,,900,0,900,Credit
+2026-11-17,OPD-1115,P-1097,Nia Joshi,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,Cash
+2026-11-17,OPD-1116,P-1174,Yash Iyer,Dr. E. Visiting,ENT,SELF,,900,0,900,Cash
+2026-11-17,OPD-1117,P-1296,Zoya Joshi,Dr. E. Visiting,ENT,COMPANY,Company D,750,75,675,Credit
+2026-11-17,OPD-1118,P-1282,Mira Sethi,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Credit
+2026-11-17,OPD-1119,P-1122,Om Sethi,Dr. F. Visiting,Gynaecology,INTERNAL DOCTOR,,700,70,630,UPI
+2026-11-17,OPD-1120,P-1381,Zoya Sethi,Dr. G. Visiting,Dermatology,COMPANY,Company D,600,30,570,UPI
+2026-11-17,OPD-1121,P-1064,Yash Khan,Dr. H. Visiting,Surgery,SELF,,800,0,800,Cash
+2026-11-17,OPD-1122,P-1233,Aarav Joshi,Dr. H. Visiting,Surgery,COMPANY,Company D,800,80,720,UPI
+2026-11-17,OPD-1123,P-1400,Arjun Khan,Dr. B. Consultant,Orthopaedics,SELF,,900,0,900,Credit
+2026-11-17,OPD-1124,P-1273,Neel Khan,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,750,75,675,Credit
+2026-11-17,OPD-1125,P-1035,Anaya Bose,Dr. A. Consultant,General Medicine,SELF,,900,0,900,UPI
+2026-11-17,OPD-1126,P-1389,Meera Pillai,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. X,900,0,900,Card
+2026-11-17,OPD-1127,P-1166,Diya Bose,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Card
+2026-11-17,OPD-1128,P-1074,Anaya Menon,Dr. F. Visiting,Gynaecology,SELF,,1000,0,1000,UPI
+2026-11-17,OPD-1129,P-1040,Nia Sethi,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,UPI
+2026-11-17,OPD-1130,P-1118,Kian Iyer,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,1300,0,1300,Credit
+2026-11-17,OPD-1131,P-1147,Mira Nair,Dr. E. Visiting,ENT,COMPANY,Company A,600,30,570,Credit
+2026-11-18,OPD-1132,P-1289,Diya Verma,Dr. E. Visiting,ENT,SELF,,600,0,600,Card
+2026-11-18,OPD-1133,P-1180,Anaya Kapoor,Dr. D. Visiting,Cardiology,SELF,,1400,0,1400,Card
+2026-11-18,OPD-1134,P-1321,Diya Bose,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Credit
+2026-11-18,OPD-1135,P-1186,Rohan Mehta,Dr. A. Consultant,General Medicine,SELF,,900,0,900,Card
+2026-11-18,OPD-1136,P-1102,Rohan Gill,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Z,1000,0,1000,Card
+2026-11-18,OPD-1137,P-1151,Dev Desai,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. Y,550,27,523,Cash
+2026-11-18,OPD-1138,P-1346,Neel Gill,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Cash
+2026-11-18,OPD-1139,P-1274,Meera Pillai,Dr. G. Visiting,Dermatology,COMPANY,Company C,600,30,570,Card
+2026-11-18,OPD-1140,P-1055,Anaya Verma,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Cash
+2026-11-18,OPD-1141,P-1331,Kabir Pillai,Dr. F. Visiting,Gynaecology,COMPANY,Company C,1200,0,1200,Credit
+2026-11-18,OPD-1142,P-1023,Diya Bose,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Credit
+2026-11-18,OPD-1143,P-1275,Rohan Sethi,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,600,0,600,Card
+2026-11-18,OPD-1144,P-1372,Rohan Menon,Dr. G. Visiting,Dermatology,COMPANY,Company A,1100,110,990,Credit
+2026-11-18,OPD-1145,P-1353,Tara Kapoor,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Y,750,0,750,Credit
+2026-11-18,OPD-1146,P-1050,Tara Gill,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Cash
+2026-11-18,OPD-1147,P-1062,Kian Mehta,Dr. G. Visiting,Dermatology,INTERNAL DOCTOR,,750,0,750,UPI
+2026-11-18,OPD-1148,P-1170,Anaya Joshi,Dr. A. Consultant,General Medicine,SELF,,400,0,400,UPI
+2026-11-18,OPD-1149,P-1106,Om Kapoor,Dr. B. Consultant,Orthopaedics,SELF,,1100,0,1100,UPI
+2026-11-18,OPD-1150,P-1001,Arjun Joshi,Dr. F. Visiting,Gynaecology,COMPANY,Company B,700,70,630,Card
+2026-11-18,OPD-1151,P-1338,Aarav Joshi,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Cash
+2026-11-19,OPD-1152,P-1022,Yash Bose,Dr. D. Visiting,Cardiology,SELF,,1400,0,1400,Credit
+2026-11-19,OPD-1153,P-1205,Riya Desai,Dr. A. Consultant,General Medicine,INTERNAL DOCTOR,,400,20,380,Credit
+2026-11-19,OPD-1154,P-1041,Dev Joshi,Dr. H. Visiting,Surgery,SELF,,800,0,800,Cash
+2026-11-19,OPD-1155,P-1319,Om Khan,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,Credit
+2026-11-19,OPD-1156,P-1258,Nia Menon,Dr. E. Visiting,ENT,SELF,,900,0,900,Cash
+2026-11-19,OPD-1157,P-1110,Riya Pillai,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,1100,110,990,UPI
+2026-11-19,OPD-1158,P-1232,Neel Menon,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Cash
+2026-11-19,OPD-1159,P-1160,Arjun Gill,Dr. F. Visiting,Gynaecology,SELF,,1000,0,1000,UPI
+2026-11-19,OPD-1160,P-1046,Kabir Mehta,Dr. H. Visiting,Surgery,SELF,,800,0,800,Credit
+2026-11-19,OPD-1161,P-1284,Diya Khan,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,750,0,750,Cash
+2026-11-19,OPD-1162,P-1384,Riya Shah,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Y,750,75,675,Card
+2026-11-19,OPD-1163,P-1259,Vihaan Joshi,Dr. F. Visiting,Gynaecology,COMPANY,Company D,700,70,630,UPI
+2026-11-19,OPD-1164,P-1188,Meera Iyer,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,750,75,675,UPI
+2026-11-19,OPD-1165,P-1314,Mira Patel,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Z,1100,110,990,Card
+2026-11-19,OPD-1166,P-1139,Sara Khan,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Card
+2026-11-19,OPD-1167,P-1073,Om Sethi,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Cash
+2026-11-19,OPD-1168,P-1382,Yash Kapoor,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. Y,400,0,400,Credit
+2026-11-19,OPD-1169,P-1189,Sara Khan,Dr. H. Visiting,Surgery,COMPANY,Company A,950,0,950,Cash
+2026-11-19,OPD-1170,P-1386,Nia Shah,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Cash
+2026-11-19,OPD-1171,P-1338,Riya Verma,Dr. E. Visiting,ENT,SELF,,900,0,900,Credit
+2026-11-19,OPD-1172,P-1386,Yash Desai,Dr. G. Visiting,Dermatology,COMPANY,Company C,750,0,750,Credit
+2026-11-19,OPD-1173,P-1347,Om Verma,Dr. B. Consultant,Orthopaedics,SELF,,750,0,750,Card
+2026-11-20,OPD-1174,P-1167,Meera Patel,Dr. E. Visiting,ENT,SELF,,750,0,750,Credit
+2026-11-20,OPD-1175,P-1066,Neel Rao,Dr. G. Visiting,Dermatology,SELF,,600,0,600,Card
+2026-11-20,OPD-1176,P-1021,Riya Patel,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Y,900,90,810,Cash
+2026-11-20,OPD-1177,P-1219,Om Sethi,Dr. F. Visiting,Gynaecology,SELF,,1200,0,1200,Credit
+2026-11-20,OPD-1178,P-1207,Aarav Khan,Dr. E. Visiting,ENT,SELF,,600,0,600,UPI
+2026-11-20,OPD-1179,P-1223,Meera Rao,Dr. H. Visiting,Surgery,COMPANY,Company D,950,0,950,Credit
+2026-11-20,OPD-1180,P-1381,Dev Rao,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Y,900,45,855,UPI
+2026-11-20,OPD-1181,P-1324,Meera Kapoor,Dr. B. Consultant,Orthopaedics,SELF,,1100,0,1100,Card
+2026-11-20,OPD-1182,P-1120,Meera Joshi,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,Card
+2026-11-20,OPD-1183,P-1078,Kabir Nair,Dr. D. Visiting,Cardiology,EXTERNAL DOCTOR,Ext. Dr. Z,900,90,810,Credit
+2026-11-20,OPD-1184,P-1229,Om Khan,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,1300,130,1170,Card
+2026-11-20,OPD-1185,P-1034,Zoya Pillai,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,Card
+2026-11-20,OPD-1186,P-1028,Tara Mehta,Dr. E. Visiting,ENT,SELF,,1100,0,1100,Card
+2026-11-20,OPD-1187,P-1019,Diya Gill,Dr. H. Visiting,Surgery,SELF,,1100,0,1100,Card
+2026-11-20,OPD-1188,P-1314,Nia Sethi,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Credit
+2026-11-20,OPD-1189,P-1292,Vihaan Khan,Dr. A. Consultant,General Medicine,SELF,,700,0,700,Credit
+2026-11-21,OPD-1190,P-1370,Nia Joshi,Dr. G. Visiting,Dermatology,COMPANY,Company C,750,37,713,Cash
+2026-11-21,OPD-1191,P-1335,Neel Joshi,Dr. C. Consultant,Paediatrics,COMPANY,Company A,550,27,523,Card
+2026-11-21,OPD-1192,P-1065,Yash Mehta,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Credit
+2026-11-21,OPD-1193,P-1158,Isha Kapoor,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Y,700,35,665,Credit
+2026-11-21,OPD-1194,P-1079,Kabir Bose,Dr. D. Visiting,Cardiology,COMPANY,Company A,900,0,900,Cash
+2026-11-21,OPD-1195,P-1305,Neel Joshi,Dr. F. Visiting,Gynaecology,COMPANY,Company B,1200,0,1200,UPI
+2026-11-21,OPD-1196,P-1022,Riya Gill,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,UPI
+2026-11-21,OPD-1197,P-1145,Kian Rao,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,UPI
+2026-11-21,OPD-1198,P-1188,Om Pillai,Dr. E. Visiting,ENT,INTERNAL DOCTOR,,900,0,900,Credit
+2026-11-21,OPD-1199,P-1257,Yash Menon,Dr. E. Visiting,ENT,SELF,,900,0,900,UPI
+2026-11-21,OPD-1200,P-1070,Arjun Shah,Dr. D. Visiting,Cardiology,SELF,,1400,0,1400,Credit
+2026-11-21,OPD-1201,P-1052,Yash Desai,Dr. F. Visiting,Gynaecology,SELF,,1200,0,1200,Card
+2026-11-21,OPD-1202,P-1230,Yash Joshi,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,600,30,570,Cash
+2026-11-21,OPD-1203,P-1013,Riya Shah,Dr. D. Visiting,Cardiology,INTERNAL DOCTOR,,1200,60,1140,Credit
+2026-11-21,OPD-1204,P-1197,Kabir Gill,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,UPI
+2026-11-21,OPD-1205,P-1365,Dev Joshi,Dr. A. Consultant,General Medicine,INTERNAL DOCTOR,,550,0,550,UPI
+2026-11-21,OPD-1206,P-1241,Rohan Verma,Dr. A. Consultant,General Medicine,SELF,,550,0,550,Credit
+2026-11-21,OPD-1207,P-1131,Vihaan Joshi,Dr. A. Consultant,General Medicine,COMPANY,Company D,400,0,400,Cash
+2026-11-21,OPD-1208,P-1062,Diya Rao,Dr. E. Visiting,ENT,COMPANY,Company D,600,30,570,Credit
+2026-11-21,OPD-1209,P-1255,Nia Patel,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,UPI
+2026-11-21,OPD-1210,P-1219,Aarav Gill,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,UPI
+2026-11-21,OPD-1211,P-1340,Kabir Gill,Dr. G. Visiting,Dermatology,SELF,,600,0,600,Cash
+2026-11-22,OPD-1212,P-1397,Kian Shah,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. Y,400,40,360,UPI
+2026-11-22,OPD-1213,P-1021,Dev Bose,Dr. A. Consultant,General Medicine,SELF,,400,0,400,Credit
+2026-11-22,OPD-1214,P-1385,Vihaan Bose,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. Y,950,0,950,Cash
+2026-11-22,OPD-1215,P-1063,Tara Menon,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Credit
+2026-11-22,OPD-1216,P-1173,Isha Verma,Dr. H. Visiting,Surgery,SELF,,1100,0,1100,Credit
+2026-11-22,OPD-1217,P-1042,Riya Mehta,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Y,1200,60,1140,UPI
+2026-11-23,OPD-1218,P-1034,Anaya Gill,Dr. H. Visiting,Surgery,COMPANY,Company C,800,0,800,Credit
+2026-11-23,OPD-1219,P-1347,Kian Gill,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Y,900,0,900,Credit
+2026-11-23,OPD-1220,P-1271,Tara Sethi,Dr. B. Consultant,Orthopaedics,COMPANY,Company C,1100,0,1100,Card
+2026-11-23,OPD-1221,P-1013,Isha Verma,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Credit
+2026-11-23,OPD-1222,P-1396,Arjun Pillai,Dr. B. Consultant,Orthopaedics,SELF,,750,0,750,UPI
+2026-11-23,OPD-1223,P-1102,Meera Joshi,Dr. E. Visiting,ENT,SELF,,900,0,900,Cash
+2026-11-23,OPD-1224,P-1227,Kabir Khan,Dr. H. Visiting,Surgery,COMPANY,Company C,800,80,720,Cash
+2026-11-23,OPD-1225,P-1364,Isha Gill,Dr. E. Visiting,ENT,EXTERNAL DOCTOR,Ext. Dr. Z,750,0,750,UPI
+2026-11-23,OPD-1226,P-1071,Anaya Verma,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Cash
+2026-11-23,OPD-1227,P-1293,Tara Pillai,Dr. F. Visiting,Gynaecology,SELF,,1200,0,1200,UPI
+2026-11-23,OPD-1228,P-1158,Neel Verma,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Credit
+2026-11-23,OPD-1229,P-1064,Dev Mehta,Dr. G. Visiting,Dermatology,COMPANY,Company D,1100,0,1100,Credit
+2026-11-23,OPD-1230,P-1327,Om Nair,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. X,700,70,630,Credit
+2026-11-23,OPD-1231,P-1265,Rohan Bose,Dr. A. Consultant,General Medicine,SELF,,400,0,400,UPI
+2026-11-23,OPD-1232,P-1363,Anaya Gill,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,Card
+2026-11-23,OPD-1233,P-1325,Mira Iyer,Dr. B. Consultant,Orthopaedics,COMPANY,Company B,750,0,750,Card
+2026-11-24,OPD-1234,P-1037,Diya Nair,Dr. E. Visiting,ENT,SELF,,900,0,900,Credit
+2026-11-24,OPD-1235,P-1104,Dev Joshi,Dr. G. Visiting,Dermatology,INTERNAL DOCTOR,,900,45,855,Card
+2026-11-24,OPD-1236,P-1204,Rohan Gill,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Cash
+2026-11-24,OPD-1237,P-1238,Meera Iyer,Dr. F. Visiting,Gynaecology,SELF,,700,0,700,Credit
+2026-11-24,OPD-1238,P-1049,Diya Bose,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Credit
+2026-11-24,OPD-1239,P-1081,Dev Khan,Dr. G. Visiting,Dermatology,SELF,,600,0,600,UPI
+2026-11-24,OPD-1240,P-1263,Kian Verma,Dr. C. Consultant,Paediatrics,SELF,,700,0,700,Card
+2026-11-24,OPD-1241,P-1046,Neel Pillai,Dr. H. Visiting,Surgery,SELF,,800,0,800,UPI
+2026-11-24,OPD-1242,P-1180,Diya Shah,Dr. D. Visiting,Cardiology,SELF,,1400,0,1400,Card
+2026-11-24,OPD-1243,P-1334,Zoya Bose,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Cash
+2026-11-24,OPD-1244,P-1135,Tara Sethi,Dr. B. Consultant,Orthopaedics,COMPANY,Company C,900,0,900,Cash
+2026-11-24,OPD-1245,P-1287,Vihaan Gill,Dr. G. Visiting,Dermatology,COMPANY,Company C,600,60,540,Cash
+2026-11-24,OPD-1246,P-1230,Mira Iyer,Dr. G. Visiting,Dermatology,SELF,,1100,0,1100,Cash
+2026-11-24,OPD-1247,P-1201,Tara Khan,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Card
+2026-11-24,OPD-1248,P-1308,Yash Sethi,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,Cash
+2026-11-24,OPD-1249,P-1365,Dev Verma,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Z,400,0,400,Credit
+2026-11-24,OPD-1250,P-1071,Dev Khan,Dr. C. Consultant,Paediatrics,EXTERNAL DOCTOR,Ext. Dr. X,900,90,810,Credit
+2026-11-24,OPD-1251,P-1172,Yash Verma,Dr. E. Visiting,ENT,SELF,,1100,0,1100,Card
+2026-11-24,OPD-1252,P-1188,Dev Desai,Dr. H. Visiting,Surgery,SELF,,800,0,800,Credit
+2026-11-24,OPD-1253,P-1305,Zoya Iyer,Dr. E. Visiting,ENT,SELF,,600,0,600,UPI
+2026-11-25,OPD-1254,P-1192,Dev Nair,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Credit
+2026-11-25,OPD-1255,P-1181,Arjun Verma,Dr. F. Visiting,Gynaecology,SELF,,1200,0,1200,UPI
+2026-11-25,OPD-1256,P-1285,Sara Rao,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Card
+2026-11-25,OPD-1257,P-1353,Zoya Khan,Dr. E. Visiting,ENT,SELF,,600,0,600,Credit
+2026-11-25,OPD-1258,P-1140,Sara Desai,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Z,1200,120,1080,Credit
+2026-11-25,OPD-1259,P-1395,Rohan Bose,Dr. G. Visiting,Dermatology,SELF,,750,0,750,Cash
+2026-11-25,OPD-1260,P-1226,Arjun Verma,Dr. E. Visiting,ENT,INTERNAL DOCTOR,,600,30,570,UPI
+2026-11-25,OPD-1261,P-1138,Mira Iyer,Dr. D. Visiting,Cardiology,SELF,,1400,0,1400,UPI
+2026-11-25,OPD-1262,P-1300,Anaya Rao,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. X,1100,110,990,UPI
+2026-11-25,OPD-1263,P-1211,Dev Verma,Dr. D. Visiting,Cardiology,INTERNAL DOCTOR,,900,0,900,Cash
+2026-11-25,OPD-1264,P-1080,Riya Verma,Dr. C. Consultant,Paediatrics,INTERNAL DOCTOR,,400,40,360,Credit
+2026-11-25,OPD-1265,P-1146,Diya Mehta,Dr. D. Visiting,Cardiology,EXTERNAL DOCTOR,Ext. Dr. Z,1050,52,998,UPI
+2026-11-25,OPD-1266,P-1090,Diya Sethi,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Y,400,20,380,UPI
+2026-11-25,OPD-1267,P-1152,Om Desai,Dr. E. Visiting,ENT,COMPANY,Company C,600,0,600,Card
+2026-11-25,OPD-1268,P-1252,Rohan Pillai,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. Y,1300,130,1170,UPI
+2026-11-25,OPD-1269,P-1083,Kian Iyer,Dr. B. Consultant,Orthopaedics,SELF,,750,0,750,UPI
+2026-11-25,OPD-1270,P-1151,Om Kapoor,Dr. A. Consultant,General Medicine,SELF,,550,0,550,UPI
+2026-11-25,OPD-1271,P-1263,Dev Mehta,Dr. G. Visiting,Dermatology,SELF,,900,0,900,Credit
+2026-11-25,OPD-1272,P-1244,Dev Rao,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. X,600,0,600,Card
+2026-11-26,OPD-1273,P-1151,Tara Rao,Dr. E. Visiting,ENT,COMPANY,Company B,600,60,540,UPI
+2026-11-26,OPD-1274,P-1232,Nia Gill,Dr. H. Visiting,Surgery,SELF,,800,0,800,Credit
+2026-11-26,OPD-1275,P-1340,Vihaan Rao,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Cash
+2026-11-26,OPD-1276,P-1360,Tara Mehta,Dr. H. Visiting,Surgery,SELF,,1300,0,1300,Cash
+2026-11-26,OPD-1277,P-1258,Vihaan Joshi,Dr. A. Consultant,General Medicine,SELF,,900,0,900,UPI
+2026-11-26,OPD-1278,P-1226,Meera Kapoor,Dr. F. Visiting,Gynaecology,SELF,,1200,0,1200,Credit
+2026-11-26,OPD-1279,P-1228,Diya Pillai,Dr. B. Consultant,Orthopaedics,SELF,,1100,0,1100,UPI
+2026-11-26,OPD-1280,P-1288,Diya Pillai,Dr. G. Visiting,Dermatology,SELF,,900,0,900,Card
+2026-11-26,OPD-1281,P-1130,Aarav Kapoor,Dr. A. Consultant,General Medicine,SELF,,700,0,700,Cash
+2026-11-26,OPD-1282,P-1176,Kabir Shah,Dr. A. Consultant,General Medicine,SELF,,700,0,700,Cash
+2026-11-26,OPD-1283,P-1209,Isha Joshi,Dr. H. Visiting,Surgery,COMPANY,Company D,800,40,760,Card
+2026-11-26,OPD-1284,P-1193,Neel Mehta,Dr. G. Visiting,Dermatology,SELF,,900,0,900,UPI
+2026-11-26,OPD-1285,P-1275,Neel Joshi,Dr. F. Visiting,Gynaecology,INTERNAL DOCTOR,,700,0,700,UPI
+2026-11-26,OPD-1286,P-1237,Mira Menon,Dr. A. Consultant,General Medicine,INTERNAL DOCTOR,,400,20,380,Credit
+2026-11-26,OPD-1287,P-1235,Tara Joshi,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Card
+2026-11-26,OPD-1288,P-1016,Riya Patel,Dr. D. Visiting,Cardiology,SELF,,900,0,900,UPI
+2026-11-26,OPD-1289,P-1051,Nia Shah,Dr. D. Visiting,Cardiology,SELF,,900,0,900,Credit
+2026-11-26,OPD-1290,P-1022,Neel Pillai,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. X,400,40,360,UPI
+2026-11-26,OPD-1291,P-1148,Anaya Khan,Dr. A. Consultant,General Medicine,COMPANY,Company C,400,40,360,UPI
+2026-11-26,OPD-1292,P-1266,Anaya Menon,Dr. E. Visiting,ENT,EXTERNAL DOCTOR,Ext. Dr. Y,600,60,540,Card
+2026-11-26,OPD-1293,P-1302,Isha Menon,Dr. A. Consultant,General Medicine,SELF,,900,0,900,Credit
+2026-11-26,OPD-1294,P-1343,Neel Khan,Dr. A. Consultant,General Medicine,COMPANY,Company D,550,55,495,Credit
+2026-11-27,OPD-1295,P-1211,Riya Joshi,Dr. H. Visiting,Surgery,COMPANY,Company D,800,80,720,UPI
+2026-11-27,OPD-1296,P-1169,Kabir Pillai,Dr. E. Visiting,ENT,SELF,,600,0,600,Card
+2026-11-27,OPD-1297,P-1097,Diya Iyer,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,1100,110,990,Cash
+2026-11-27,OPD-1298,P-1370,Mira Kapoor,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Y,600,60,540,UPI
+2026-11-27,OPD-1299,P-1007,Vihaan Kapoor,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Cash
+2026-11-27,OPD-1300,P-1309,Vihaan Sethi,Dr. H. Visiting,Surgery,COMPANY,Company B,800,80,720,Card
+2026-11-27,OPD-1301,P-1238,Mira Gill,Dr. E. Visiting,ENT,SELF,,900,0,900,Card
+2026-11-27,OPD-1302,P-1254,Kian Desai,Dr. E. Visiting,ENT,COMPANY,Company D,750,75,675,Card
+2026-11-27,OPD-1303,P-1160,Riya Shah,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,UPI
+2026-11-27,OPD-1304,P-1283,Om Menon,Dr. C. Consultant,Paediatrics,INTERNAL DOCTOR,,400,20,380,Card
+2026-11-27,OPD-1305,P-1168,Anaya Sethi,Dr. C. Consultant,Paediatrics,SELF,,400,0,400,UPI
+2026-11-27,OPD-1306,P-1350,Dev Iyer,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,1300,130,1170,Credit
+2026-11-27,OPD-1307,P-1375,Tara Nair,Dr. H. Visiting,Surgery,EXTERNAL DOCTOR,Ext. Dr. X,1100,0,1100,Credit
+2026-11-27,OPD-1308,P-1030,Yash Shah,Dr. C. Consultant,Paediatrics,COMPANY,Company A,900,90,810,Cash
+2026-11-27,OPD-1309,P-1322,Anaya Mehta,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Z,700,0,700,UPI
+2026-11-27,OPD-1310,P-1233,Tara Shah,Dr. A. Consultant,General Medicine,EXTERNAL DOCTOR,Ext. Dr. Z,400,40,360,Credit
+2026-11-28,OPD-1311,P-1235,Om Rao,Dr. F. Visiting,Gynaecology,SELF,,1000,0,1000,UPI
+2026-11-28,OPD-1312,P-1332,Diya Mehta,Dr. E. Visiting,ENT,COMPANY,Company D,600,60,540,Credit
+2026-11-28,OPD-1313,P-1243,Diya Patel,Dr. G. Visiting,Dermatology,SELF,,1100,0,1100,UPI
+2026-11-28,OPD-1314,P-1330,Dev Desai,Dr. B. Consultant,Orthopaedics,COMPANY,Company A,900,45,855,UPI
+2026-11-28,OPD-1315,P-1138,Diya Mehta,Dr. D. Visiting,Cardiology,COMPANY,Company C,1400,70,1330,Cash
+2026-11-28,OPD-1316,P-1008,Vihaan Joshi,Dr. C. Consultant,Paediatrics,SELF,,550,0,550,Credit
+2026-11-28,OPD-1317,P-1083,Om Rao,Dr. B. Consultant,Orthopaedics,SELF,,750,0,750,Credit
+2026-11-28,OPD-1318,P-1071,Kabir Gill,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. X,1000,100,900,Cash
+2026-11-28,OPD-1319,P-1174,Nia Sethi,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Y,600,0,600,Cash
+2026-11-28,OPD-1320,P-1251,Anaya Gill,Dr. E. Visiting,ENT,SELF,,900,0,900,Credit
+2026-11-28,OPD-1321,P-1299,Neel Mehta,Dr. G. Visiting,Dermatology,COMPANY,Company C,600,60,540,UPI
+2026-11-28,OPD-1322,P-1078,Neel Joshi,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,600,30,570,Credit
+2026-11-28,OPD-1323,P-1054,Kabir Patel,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Card
+2026-11-28,OPD-1324,P-1389,Arjun Desai,Dr. H. Visiting,Surgery,SELF,,950,0,950,UPI
+2026-11-28,OPD-1325,P-1220,Kian Menon,Dr. B. Consultant,Orthopaedics,SELF,,600,0,600,Cash
+2026-11-29,OPD-1326,P-1371,Mira Rao,Dr. G. Visiting,Dermatology,SELF,,600,0,600,UPI
+2026-11-29,OPD-1327,P-1137,Sara Iyer,Dr. G. Visiting,Dermatology,EXTERNAL DOCTOR,Ext. Dr. Y,600,0,600,UPI
+2026-11-29,OPD-1328,P-1141,Riya Bose,Dr. B. Consultant,Orthopaedics,COMPANY,Company D,600,30,570,Cash
+2026-11-29,OPD-1329,P-1126,Zoya Kapoor,Dr. F. Visiting,Gynaecology,SELF,,850,0,850,Credit
+2026-11-29,OPD-1330,P-1003,Neel Khan,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Z,600,30,570,Credit
+2026-11-29,OPD-1331,P-1220,Nia Joshi,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Y,1000,50,950,Card
+2026-11-29,OPD-1332,P-1160,Isha Sethi,Dr. D. Visiting,Cardiology,SELF,,1200,0,1200,Card
+2026-11-29,OPD-1333,P-1294,Anaya Khan,Dr. E. Visiting,ENT,SELF,,900,0,900,Credit
+2026-11-30,OPD-1334,P-1337,Rohan Menon,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Credit
+2026-11-30,OPD-1335,P-1245,Om Sethi,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,900,90,810,Credit
+2026-11-30,OPD-1336,P-1359,Mira Mehta,Dr. A. Consultant,General Medicine,SELF,,550,0,550,Cash
+2026-11-30,OPD-1337,P-1085,Nia Shah,Dr. D. Visiting,Cardiology,SELF,,1050,0,1050,Credit
+2026-11-30,OPD-1338,P-1005,Meera Iyer,Dr. F. Visiting,Gynaecology,COMPANY,Company B,1000,0,1000,UPI
+2026-11-30,OPD-1339,P-1237,Om Joshi,Dr. H. Visiting,Surgery,COMPANY,Company C,950,47,903,Cash
+2026-11-30,OPD-1340,P-1212,Kabir Desai,Dr. H. Visiting,Surgery,INTERNAL DOCTOR,,800,40,760,UPI
+2026-11-30,OPD-1341,P-1233,Vihaan Verma,Dr. F. Visiting,Gynaecology,EXTERNAL DOCTOR,Ext. Dr. Y,850,42,808,Credit
+2026-11-30,OPD-1342,P-1369,Kian Khan,Dr. B. Consultant,Orthopaedics,SELF,,900,0,900,Cash
+2026-11-30,OPD-1343,P-1363,Meera Patel,Dr. E. Visiting,ENT,SELF,,600,0,600,Card
+2026-11-30,OPD-1344,P-1124,Yash Nair,Dr. B. Consultant,Orthopaedics,INTERNAL DOCTOR,,600,60,540,UPI
+2026-11-30,OPD-1345,P-1236,Anaya Sethi,Dr. F. Visiting,Gynaecology,COMPANY,Company B,1200,60,1140,UPI
+2026-11-30,OPD-1346,P-1377,Nia Kapoor,Dr. G. Visiting,Dermatology,INTERNAL DOCTOR,,900,0,900,Credit
+2026-11-30,OPD-1347,P-1002,Vihaan Kapoor,Dr. G. Visiting,Dermatology,SELF,,900,0,900,Card
+2026-11-30,OPD-1348,P-1274,Isha Gill,Dr. B. Consultant,Orthopaedics,EXTERNAL DOCTOR,Ext. Dr. Y,1100,0,1100,UPI
+2026-11-30,OPD-1349,P-1343,Zoya Khan,Dr. H. Visiting,Surgery,COMPANY,Company D,800,40,760,Credit
+2026-11-30,OPD-1350,P-1180,Kian Nair,Dr. B. Consultant,Orthopaedics,SELF,,750,0,750,Card
+2026-11-30,OPD-1351,P-1060,Anaya Bose,Dr. B. Consultant,Orthopaedics,COMPANY,Company A,600,30,570,UPI

@@ -1,0 +1,9 @@
+doctor,department,type,share_pct
+Dr. A. Consultant,General Medicine,Full time,0
+Dr. B. Consultant,Orthopaedics,Full time,0
+Dr. C. Consultant,Paediatrics,Full time,0
+Dr. D. Visiting,Cardiology,Visiting,80
+Dr. E. Visiting,ENT,Visiting,80
+Dr. F. Visiting,Gynaecology,Visiting,75
+Dr. G. Visiting,Dermatology,Visiting,70
+Dr. H. Visiting,Surgery,Visiting,80
